@@ -1,0 +1,12 @@
+# EXAMPLE VALUES ONLY - copy to config.yaml and adjust
+admit_threshold: 80        # example: minimum total score to admit a prompt
+excellent_threshold: 90   # example: minimum total score to mark as excellent
+purification_interval: weekly   # example value; implementation assumes weekly runs
+max_age_days: 90          # example: entries older than this may be expired
+min_score_to_keep: 60     # example: entries below this may be demoted
+weights:
+  subject: 25             # example: max points for subject dimension
+  visual: 25              # example: max points for visual dimension
+  style: 20               # example: max points for style dimension
+  detail: 20              # example: max points for detail dimension
+  reusability: 10         # example: max points for reusability dimension

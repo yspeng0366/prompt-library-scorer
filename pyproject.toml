@@ -1,0 +1,25 @@
+[project]
+name = "prompt-library-scorer"
+version = "0.1.0"
+description = "Pure rule‑based scoring for prompt libraries (no LLM calls)."
+requires-python = ">=3.9"
+authors = [{name = "prompt-library-scorer contributors"}]
+license = {text = "MIT"}
+readme = "README.md"
+keywords = ["prompt", "scoring", "rule-based", "library"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+prompt-scorer = "scorer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = ["tests"]
